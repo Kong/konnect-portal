@@ -49,19 +49,11 @@ jobs:
       - name: Build
         run: yarn build
         # run 3 copies of the current job in parallel
-      - name: Install Chrome for Testing 157
-        # Chrome 158+ rejects Cypress's Storage.clearDataForOrigin call with origin '*',
-        # which aborts the run when Cypress opens the second spec.
-        # See https://github.com/cypress-io/cypress/issues/35195
-        # Remove this pin once Cypress is upgraded to >= 15.21.2 / 16.3.0.
-        uses: browser-actions/setup-chrome@48483d551c22a1fe6154c6a195ccc6d5773dc8c4 # v2.2.0
-        with:
-          chrome-version: 157
       - name: Run split Cypress tests 🧪
         uses: cypress-io/github-action@248bde77443c376edc45906ede03a1aba9da0462
         with:
           start: node cypress.server.mjs
-          browser: chrome-for-testing
+          browser: chrome
         # pass the machine index and the total number
         env:
           SPLIT: ${{ strategy.job-total }}
