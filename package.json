@@ -91,6 +91,8 @@
     "vue-tsc": "1.8.4"
   },
   "resolutions": {
+    "**/@swagger-api/apidom-reference/minimatch": "11.0.12",
+    "**/swagger-ui/patch-package/rimraf/glob/minimatch": "3.1.4",
     "cross-spawn": "7.1.0",
     "form-data": "4.0.6"
   },
