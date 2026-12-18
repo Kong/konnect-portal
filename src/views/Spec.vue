@@ -295,11 +295,6 @@ export default defineComponent({
           }
         }
       })
-
-      // trigger registration modal if an application param is passed
-      if ($route.query.application) {
-        viewSpecRegistrationModalIsVisible.value = true
-      }
     })
 
     watch(() => $route.params.product_version, async (productVersionId, oldValue) => {
@@ -323,11 +318,6 @@ export default defineComponent({
 
       await processProduct()
       await loadSwagger()
-
-      // trigger registration modal if an application param is passed
-      if ($route.query.application) {
-        viewSpecRegistrationModalIsVisible.value = true
-      }
     })
 
     function triggerViewSpecModal () {
@@ -528,6 +518,12 @@ export default defineComponent({
 
       if (currentProductVersion) {
         currentVersion.value = currentProductVersion
+      }
+
+      // trigger registration modal if an application param is passed,
+      // without waiting for the spec to be fetched
+      if ($route.query.application) {
+        viewSpecRegistrationModalIsVisible.value = true
       }
 
       // if we have a product version, fetch the spec
