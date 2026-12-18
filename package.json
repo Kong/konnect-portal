@@ -35,7 +35,7 @@
     "@kong-ui-public/spec-renderer": "2.3.0",
     "@kong/kong-auth-elements": "2.12.6",
     "@kong/kongponents": "8.127.0",
-    "@kong/markdown": "1.7.8",
+    "@kong/markdown": "1.7.20",
     "@kong/sdk-portal-js": "2.16.0",
     "@unhead/vue": "1.11.6",
     "@xstate/vue": "2.0.0",
@@ -93,6 +93,7 @@
   "resolutions": {
     "**/@swagger-api/apidom-reference/minimatch": "11.0.12",
     "**/swagger-ui/patch-package/rimraf/glob/minimatch": "3.1.4",
+    "**/markdown-it-textual-uml/mermaid": "10.9.8",
     "dompurify": "3.5.1",
     "@vue/compiler-dom": "3.5.46",
     "@vue/shared": "3.5.46",
