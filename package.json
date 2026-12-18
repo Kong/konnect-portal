@@ -91,6 +91,8 @@
     "vue-tsc": "2.2.12"
   },
   "resolutions": {
+    "**/@swagger-api/apidom-reference/minimatch": "11.0.12",
+    "**/swagger-ui/patch-package/rimraf/glob/minimatch": "3.1.4",
     "**/markdown-it-textual-uml/mermaid": "10.9.8",
     "dompurify": "3.5.1",
     "@vue/compiler-dom": "3.5.46",
