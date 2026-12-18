@@ -1,0 +1,1 @@
+import{_ as n}from"./index-D0cx-Blf.js";import{b as c,i as e,p as o,l as s,D as a}from"./vue-DE4clbaf.js";import"./kongponents-Bs0s0gSe.js";import"./specRenderer-8eUQ0HjW.js";const _={};function i(l,m){const t=c("router-view");return e(),o(t,null,{default:s(({Component:r})=>[(e(),o(a(r)))]),_:1})}const v=n(_,[["render",i]]);export{v as default};

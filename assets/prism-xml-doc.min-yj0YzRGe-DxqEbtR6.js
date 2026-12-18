@@ -1,0 +1,1 @@
+(function(a){function e(r,g){a.languages[r]&&a.languages.insertBefore(r,"comment",{"doc-comment":g})}var n=a.languages.markup.tag,t={pattern:/\/\/\/.*/,greedy:!0,alias:"comment",inside:{tag:n}},s={pattern:/'''.*/,greedy:!0,alias:"comment",inside:{tag:n}};e("csharp",t),e("fsharp",t),e("vbnet",s)})(Prism);
