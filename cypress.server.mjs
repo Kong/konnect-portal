@@ -1,11 +1,13 @@
 import path from 'path'
 import express from 'express'
+import helmet from 'helmet'
 
 const app = express()
 const port = 8088
 
 const __dirname = path.resolve()
 
+app.use(helmet())
 app.use(express.static('dist', { index: false }))
 app.use(express.json())
 
