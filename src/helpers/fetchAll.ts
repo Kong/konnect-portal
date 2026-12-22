@@ -6,10 +6,15 @@ export async function fetchAll (fn: (meta: { pageNumber: number, pageSize: numbe
 
   const { data } = await fn(meta)
   const results = [...data.data]
+  const total = data?.meta?.page?.total ?? 0
 
-  while (results.length <= data?.meta?.total) {
+  while (results.length < total) {
     meta.pageNumber++
     const { data: newData } = await fn(meta)
+
+    if (!newData?.data?.length) {
+      break
+    }
 
     results.push(...newData.data)
   }
