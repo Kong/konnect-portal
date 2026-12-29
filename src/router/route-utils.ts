@@ -71,14 +71,14 @@ export function removeQueryParam (queryParam) {
   window.history.pushState({ path: newUrl }, '', newUrl)
 }
 
-// This function is supposed to check KRN permissions or any explicit defined cgeck
+// This function is supposed to check KRN permissions or any explicitly defined check
 // if it exists for route in `meta.isAuthorized`
-// Common case look like we might want to chceck for only KRN there like
+// Common case looks like we might want to check for only KRN there like
 // isAuthorized: route => canUserAccess({ service: 'accounts', action: '#consume', resourcePath: 'somePath }),
 
 export async function verifyDeveloperIsAuthorizedForRoute (to, data) {
   // Set to true if the meta.isAuthorized is not set on the route
-  // or if meta.isAuthrized evaluates to true (via boolean or calling the function)
+  // or if meta.isAuthorized evaluates to true (via boolean or calling the function)
   return to.meta?.isAuthorized === undefined ||
   to.meta?.isAuthorized === true ||
   (typeof to.meta?.isAuthorized === 'function' && await to.meta?.isAuthorized(to, data) === true)
@@ -86,7 +86,7 @@ export async function verifyDeveloperIsAuthorizedForRoute (to, data) {
 
 // This function is supposed to check all meta requirements related to access permission to that route
 // except for KRN permissions.
-// For now it's only realted to LD feature flag, in future we might extend it as it's done in Konnect
+// For now it's only related to LD feature flag, in future we might extend it as it's done in Konnect
 
 export function verifyDeveloperFulfillMetaForRoute (to) {
   if (to?.matched?.length > 0) {

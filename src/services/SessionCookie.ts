@@ -43,7 +43,7 @@ export default class SessionCookie {
       return window.btoa(encodeURIComponent(JSON.stringify(data)))
     } catch (e) {
       if (!data.developer) {
-        // this means session invalided
+        // this means session invalidated
         // do not console any error.
         return
       }
@@ -165,7 +165,7 @@ export default class SessionCookie {
       }
     } catch (err) {
       // Not reachable as kongAuthApi.authentication.refresh() call
-      // is silently failing on 401 response and its not catched - so the behavior was reimplemented in
+      // is silently failing on 401 response and it's not caught - so the behavior was reimplemented in
       // interceptor of KongAuthApi
       return true
     }

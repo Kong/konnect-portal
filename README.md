@@ -116,7 +116,7 @@ yarn build
 ## Contributing
 
 Please take the time to become familiar with our standards outlined below.
-First and foremost please and comply with the standards outlined in the [CODE_OF_CONDUCT](./CODE_OF_CONDUCT.md).
+First and foremost please comply with the standards outlined in the [CODE_OF_CONDUCT](./CODE_OF_CONDUCT.md).
 
 ### Committing Changes
 

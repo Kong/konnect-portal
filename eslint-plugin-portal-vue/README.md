@@ -1,6 +1,6 @@
 # eslint-plugin-portal-vue
 
-This local ESLint plugin serves custom rules specific to the Konnect UI application. In theory, we could publish as a standalone package; however, since it's mainly being used as part of our Vue 2.7 and Vue 3 migration path, it's just linked locally for now. It is literraly a copy of `eslint-plugin-konnect-vue` eslint plugin.
+This local ESLint plugin serves custom rules specific to the Konnect UI application. In theory, we could publish as a standalone package; however, since it's mainly being used as part of our Vue 2.7 and Vue 3 migration path, it's just linked locally for now. It is literally a copy of `eslint-plugin-konnect-vue` eslint plugin.
 
 ## Installation
 
