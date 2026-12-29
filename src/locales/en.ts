@@ -191,7 +191,7 @@ export const en = {
   refreshTokenModal: {
     title: 'Application Secret',
     proceed: 'Proceed',
-    description1: 'Here is new secret for your application. The client secret will ',
+    description1: 'Here is the new secret for your application. The client secret will ',
     description2: 'only be shown once. ',
     description3: 'Please copy this value and keep for your records.',
     secret: 'Secret: '

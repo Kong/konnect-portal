@@ -47,7 +47,7 @@ export default class KongAuthApi {
         if (originalErr.response.status === 401 && !originalRequest._retry) {
           // If the original request is to refresh the auth token, and the request has failed, do not retry requests
           // It is directly done there, as in SessionCookie this.kongAuthApi.authentication.refresh() call
-          // is silently failing on 401 response and its not possible to rely on code there
+          // is silently failing on 401 response and it's not possible to rely on code there
           if (originalRequest.url.includes('/developer/refresh')) {
             // Refresh token was invalid, so don't retry requests
             authTokenIsRefreshing.value = false
@@ -78,7 +78,7 @@ export default class KongAuthApi {
           return new Promise((resolve, reject) => {
             const sessionDoesExist = this.session.exists()
 
-            // If session does not exist its not worth to even try to refresh
+            // If session does not exist it's not worth to even try to refresh
             if (!sessionDoesExist) {
               if (this.authErrorCallback) {
                 this.authErrorCallback(originalErr)

@@ -216,7 +216,7 @@ export const portalRouter = () => {
 
     const sessionDoesExist = session.exists()
 
-    // check if needed refirect after SSO login to the page to which we tried access previously
+    // check if needed redirect after SSO login to the page to which we tried access previously
     if (
       shouldRedirectUserToPreviouslyAccessedRoute({
         isPublic: isPublic.value,
